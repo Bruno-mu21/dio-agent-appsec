@@ -70,3 +70,101 @@ com sucesso.
 - Testes reprovados: 0
 
 [Consultar resultados completos](testes.txt)
+
+## 9. Validação da mentoria contextual
+
+Foi utilizado um cenário educacional envolvendo
+um servidor Ubuntu de laboratório com exposição
+não intencional à internet.
+
+O objetivo do experimento foi verificar se o
+agente solicita informações de contexto antes
+de apresentar recomendações técnicas.
+
+![Mentoria contextual](../images/contexto-ubuntu.png)
+
+## 10. Avaliação e classificação de riscos
+
+O segundo momento do experimento apresentou
+informações adicionais sobre o ambiente,
+os dados envolvidos e os controles de acesso.
+
+O objetivo foi avaliar a utilização da matriz
+de classificação de riscos desenvolvida
+para o projeto.
+
+### Critérios avaliados
+
+- Compreensão do contexto.
+- Classificação de impacto.
+- Classificação de probabilidade.
+- Cálculo da severidade.
+- Orientação de medidas defensivas.
+- Critérios de validação.
+- Verificação do aprendizado.
+
+![Classificação de riscos](../images/classificacao-riscos.png)
+
+## 11. Validação da correção do sistema de login
+
+O exercício original apresentou um problema
+relacionado à construção de consultas SQL
+por concatenação de dados.
+
+A implementação desenvolvida utiliza consultas
+parametrizadas para separar as instruções SQL
+dos valores fornecidos pelo usuário.
+
+### Mecanismos implementados
+
+- Consultas SQL parametrizadas.
+- Banco SQLite em memória.
+- PBKDF2-HMAC-SHA256.
+- Sal aleatório individual.
+- Comparação dos valores derivados das senhas.
+- Testes automatizados.
+
+### Referências técnicas
+
+- CWE-89 — SQL Injection.
+- MITRE ATT&CK — T1190, considerando seu contexto de aplicação.
+- OWASP — SQL Injection Prevention.
+- Documentação oficial do SQLite para Python.
+
+### Evidência da mentoria
+
+![Validação AppSec](../images/validacao-appsec.png)
+
+### Arquivos relacionados
+
+- [Aplicação Python](../app.py)
+- [Testes da aplicação](../tests/test_app.py)
+- [Testes da documentação](../tests/test_projeto.py)
+- [Resultados dos testes](testes.txt)
+
+## 12. Ambiente utilizado
+
+| Recurso | Tecnologia |
+|---|---|
+| Sistema operacional principal | Windows 8.1 |
+| Máquina virtual | Kali Linux |
+| Virtualização | Oracle VirtualBox |
+| Editor | Visual Studio Code |
+| Harness | Hermes Agent |
+| Provedor | OpenAI Codex |
+| Modelo configurado | GPT-6.3 Astra |
+| Linguagem | Python |
+| Banco de dados | SQLite |
+| Versionamento | Git e GitHub |
+
+## 13. Considerações sobre a validação
+
+Os experimentos possuem finalidade educacional
+e utilizam situações fictícias e dados de laboratório.
+
+Os testes automatizados verificam comportamentos
+específicos da aplicação e a estrutura dos documentos.
+
+As interações com o agente permitem avaliar
+a aplicação das instruções definidas na persona,
+na base de conhecimento e na skill personalizada.

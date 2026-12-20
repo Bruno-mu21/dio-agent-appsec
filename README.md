@@ -181,24 +181,62 @@ O projeto contém dez testes automatizados.
 | Cabeçalho da skill | Verificar metadados |
 | Registro da skill | Verificar integração |
 
-## 📸 Evidências
+## 📸 Evidências do projeto
 
-As evidências das atividades serão disponibilizadas
-na pasta abaixo.
+O desenvolvimento foi documentado por meio
+de capturas de tela, testes automatizados
+e interações com o agente de inteligência artificial.
 
-[Consultar evidências](evidencias/README.md)
+### Sistema de autenticação
 
-## 📚 Conceitos aplicados
+![Sistema de login](images/usuario-cadastrado.png)
 
-- Inteligência Artificial Generativa.
-- Engenharia de Prompt.
-- Agentes de Inteligência Artificial.
-- Segurança da Informação.
-- Application Security.
-- Desenvolvimento Seguro.
-- Gestão de Riscos.
-- Prevenção de SQL Injection.
-- Qualidade de Software.
+### Testes automatizados
+
+![Testes automatizados](images/testes-automatizados.png)
+
+### Integração com o Hermes Agent
+
+![Hermes Agent](images/hermes-funcionando.png)
+
+### Mentoria contextual
+
+![Mentoria contextual](images/contexto-ubuntu.png)
+
+### Classificação de riscos
+
+![Classificação de riscos](images/classificacao-riscos.png)
+
+### Validação da correção de segurança
+
+![Validação AppSec](images/validacao-appsec.png)
+
+### Documentação completa
+
+- [Consultar todas as evidências](evidencias/README.md)
+- [Consultar resultados dos testes](evidencias/testes.txt)
+
+## 🎓 Aprendizados adquiridos
+
+Durante o desenvolvimento deste projeto,
+aprendi a personalizar o comportamento de agentes
+de inteligência artificial através de arquivos
+de configuração e instruções em Markdown.
+
+O projeto permitiu aprofundar conhecimentos em:
+
+- Desenvolvimento de agentes de IA.
+- Engenharia de prompts.
+- Segurança de aplicações.
+- Gestão e classificação de riscos.
+- Consultas SQL parametrizadas.
+- Proteção de credenciais.
+- Testes automatizados.
+- Documentação e versionamento de software.
+
+Também foi possível compreender a importância
+de considerar o contexto de um sistema antes
+de recomendar medidas de segurança.
 
 ## 📖 Referências
 
