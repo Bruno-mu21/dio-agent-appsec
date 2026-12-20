@@ -10,3 +10,36 @@ Thumbs.db
 # Logs e temporários
 *.log
 .tmp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Banco de dados
+*.db
+*.sqlite
+*.sqlite3
+
+# Arquivos de configuração locais
+.vscode/
+.idea/
+.hermes/
+.hermes.md
+AGENTS.override.md
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp

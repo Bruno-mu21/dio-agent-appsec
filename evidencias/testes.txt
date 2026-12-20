@@ -1,0 +1,15 @@
+test_campos_vazios (test_app.TestLogin.test_campos_vazios) ... ok
+test_consulta_parametrizada (test_app.TestLogin.test_consulta_parametrizada) ... ok
+test_login_valido (test_app.TestLogin.test_login_valido) ... ok
+test_sais_diferentes (test_app.TestLogin.test_sais_diferentes) ... ok
+test_senha_incorreta (test_app.TestLogin.test_senha_incorreta) ... ok
+test_usuario_duplicado (test_app.TestLogin.test_usuario_duplicado) ... ok
+test_usuario_inexistente (test_app.TestLogin.test_usuario_inexistente) ... ok
+test_arquivos_obrigatorios (test_projeto.TestProjeto.test_arquivos_obrigatorios) ... ok
+test_cabecalho_skill (test_projeto.TestProjeto.test_cabecalho_skill) ... ok
+test_registro_skill (test_projeto.TestProjeto.test_registro_skill) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 8.743s
+
+OK
